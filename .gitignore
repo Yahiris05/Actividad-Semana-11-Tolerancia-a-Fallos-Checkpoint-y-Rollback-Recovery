@@ -1,0 +1,15 @@
+# Compilations and executables
+*.exe
+*.o
+*.obj
+
+# Checkpoint files
+checkpoint_rank_*.bin
+
+# Crash simulation files
+crash_simulated.txt
+
+# OS-specific files
+Thumbs.db
+Desktop.ini
+.DS_Store
